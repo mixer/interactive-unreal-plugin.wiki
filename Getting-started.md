@@ -1,6 +1,6 @@
 ## Getting Started
 
-These instructions are written assuming you are (building the Unreal Engine from source)[https://www.unrealengine.com/ue4-on-github]. If you aren't, don't worry, the steps are almost the same so you can still use these instructions.
+These instructions are written assuming you are [building the Unreal Engine from source](https://www.unrealengine.com/ue4-on-github). If you aren't, don't worry, the steps are almost the same so you can still use these instructions.
 
 ### Build the plugin
 
