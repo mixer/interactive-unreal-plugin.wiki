@@ -47,3 +47,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 10. Type **https://www.bing.com** in **Redirect Uri** field.
 11. Click the **Login** button.
 12. Follow the instructions in the log in dialog to log in to Mixer.
+13. Select your interactive project from the Game Name dropdown.
+14. Select your Game Version Id from the dropdown.
+15. Press the **Save local...** button. This will make Unreal's Blueprint system aware of the controls in your interactive project.
+
+### Logging in to Mixer
+
