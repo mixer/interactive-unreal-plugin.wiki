@@ -11,19 +11,39 @@ These instructions are written assuming you are (building the Unreal Engine from
 5. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
 6. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
 
-### Linking your Unreal game to Mixer
+### Create an interactive project
+
+1. Go to Interactive Studio (https://mixer.com/i/studio).
+2. Create a new project and name it "HelloWorld". Then click **Save**.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-new-project.png)
+
+3. Click the **Build** tab at the top of the **Interactive Studio Editor** as shown in the screenshot below:
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
+
+4. Add a new scene called "default".
+5. Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in your Unreal Blueprints or game code.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
+
+6. Drop the button on the grid.
+7. Click **Save**.
+
+### Linking your interactive project to Unreal
 
 1. In the Unreal Editor, go to **Edit** > **Plugins** to open the Project Settings window.
-2. In the left pane, go to **Installed** > **Misc** and select **Mixer**. Check the **Enabled** checkbox and restart the Unreal editor.
+2. In the left pane, go to **Installed** > **Misc** and select **Mixer**. Check the **Enabled** checkbox, then click the **Restart now** button to restart the Unreal editor.
 3. Open a web browser and go to [Mixer's Interactive Studio](https://mixer.com/lab/oauth) to create an OAuth client.
 4. Click the **Create new client** button to create a new OAuth client.
 5. Fill out the form with these values:
 * Name: MyOAuthClient
-* Website: http://mixer.com
+* Website: http://www.mixer.com
 * Hosts: *.mixer.com
 6. Press **Create** to create the client.
 7. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
 8. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
 9. Copy the **Client ID** of the OAuth client we just created and paste it in the **Client ID** field.
-10. Copy the value for **Hosts** for the OAuth client and paste it in the **Redirect Uri** field.
-10. 
+10. Type **https://www.bing.com** in **Redirect Uri** field.
+11. Click the **Login** button.
+12. Follow the instructions in the log in dialog to log in to Mixer.
