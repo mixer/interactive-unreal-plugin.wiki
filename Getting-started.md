@@ -22,11 +22,12 @@ These instructions are written assuming you are [building the Unreal Engine from
 
 4. Add a new scene called "default".
 5. Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in your Unreal Blueprints or game code.
+6. Enter "Give Health" as the text property for the button.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
 
-6. Drop the button on the grid.
-7. Click **Save**.
+7. Drop the button on the grid.
+8. Click **Save**.
 
 ### Linking your interactive project to Unreal
 
@@ -51,3 +52,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 
 ### Logging in to Mixer
 
+1. Open any Blueprint that supports an EventGraph. For example, a level Blueprint.
+2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category and connect the input to a suitable event trigger. For instance, the BeginPlay event.
+3. This node requires a PlayerController object as input. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
+4. Connect the output of LoginSilently to a StartInteractivity node from the Mixer category.
+5. Press Play in the Editor to test this out.
+6. Go to mixer.com/<your channel name> and you will see a "Give Health" button.
