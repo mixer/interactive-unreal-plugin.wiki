@@ -35,30 +35,47 @@ These instructions are written assuming you are [building the Unreal Engine from
 2. In the left pane, go to **Installed** > **Misc** and select **Mixer**. Check the **Enabled** checkbox, then click the **Restart now** button to restart the Unreal editor.
 3. Open a web browser and go to [Mixer's Interactive Studio](https://mixer.com/lab/oauth) to create an OAuth client.
 4. Click the **Create new client** button to create a new OAuth client.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth.PNG)
+
 5. Fill out the form with these values:
 * Name: MyOAuthClient
 * Website: http://www.mixer.com
 * Hosts: *.mixer.com
 6. Press **Create** to create the client.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
+
 7. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
 8. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
 9. Copy the **Client ID** of the OAuth client we just created and paste it in the **Client ID** field.
 10. Type **https://www.bing.com** in **Redirect Uri** field.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-link-to-unreal.PNG)
+
 11. Click the **Login** button.
 12. Follow the instructions in the log in dialog to log in to Mixer.
 13. Select your interactive project from the Game Name dropdown.
 14. Select your Game Version Id from the dropdown.
 15. Press the **Save local...** button. This will make Unreal's Blueprint system aware of the controls in your interactive project.
 
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-save-local.PNG)
+
 ### Logging in to Mixer
 
-1. Open any Blueprint that supports an EventGraph. For example, a level Blueprint.
+1. Create a new Blueprint. Select Actor as the type and name it "MixerBlueprint".
 2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category and connect the input to a suitable event trigger. For instance, the BeginPlay event.
 3. This node requires a PlayerController object as input. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
 4. Connect the output of LoginSilently to a StartInteractivity node from the Mixer category.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-login-blueprint.PNG)
+
 5. Right click and search for the string "giveHealth". You will see the button you created in Interactive Studio.
 6. Right click and search for the string "Print Text". Add a Print Text node to the canvas. Change the In Text property to "Health++".
 7. Connect the Pressed output to the Print Text input.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-give-health-blueprint.PNG)
+
 8. Save and close the Blueprint editor.
 9. Drag your Blueprint on to the scene.
 10. Save and press Play in the Editor to test this out.
