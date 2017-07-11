@@ -4,7 +4,7 @@ Imagine allowing your audience to easily control a secondary character within yo
 
 **Getting started**   
 A tutorial to teach you the basics of getting your game integrated with Beam.   
-[Getting started](https://github.com/mixer/interactive-unreal-plugin/wiki/Getting-started)
+[Getting started (Blueprints)](https://github.com/mixer/interactive-unreal-plugin/wiki/Getting-started-using-Blueprints)
 
 **Troubleshooting guide**   
 A useful guide for common errors and how to fix them.   
