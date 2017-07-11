@@ -83,7 +83,7 @@ These instructions are written assuming you are [building the Unreal Engine from
 #include <MixerInteractivityTypes.h>
 #include "MyActor.generated.h"
 ```
-6. In MyActor.cpp, add the following code to the AMyActor::BeginPlay method. Get a reference to the MixerInteractityModule and call LoginSilently to authenticate with Mixer:
+6. In MyActor.cpp, add the following code to the AMyActor::BeginPlay method. This will authenticate with the Mixer service:
 
 ```
     IMixerInteractivityModule::Get().LoginSilently();
