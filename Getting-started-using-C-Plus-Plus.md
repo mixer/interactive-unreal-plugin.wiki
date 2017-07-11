@@ -72,7 +72,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 3. Go to Visual Studio and under your game's project in the folder <project name>\Source\<project name>, you will see a file called "<Project Name>.Build.cs". Open that file.
 4. Add "MixerInteractivity"to the list of public dependency modules. This will help Unreal find the header files for the Mixer SDK.
 
-```PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });```
+```
+PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
+```
 
 5. Next, go to MyActor.cpp and add the following includes:
 
