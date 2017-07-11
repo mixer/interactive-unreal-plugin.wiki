@@ -21,7 +21,7 @@ These instructions are written assuming you are [building the Unreal Engine from
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-click-build-tab.png)
 
 4. Add a new scene called "default".
-5. Add a new control. Make sure the control type is set to button (this is the default). Name the button "GiveHealth". This is the string is referenced in your Unreal Blueprints or game code.
+5. Add a new control. Make sure the control type is set to button (this is the default). Name the button "giveHealth". This is the string is referenced in your Unreal Blueprints or game code.
 6. Enter "Give Health" as the text property for the button.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
@@ -56,5 +56,11 @@ These instructions are written assuming you are [building the Unreal Engine from
 2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category and connect the input to a suitable event trigger. For instance, the BeginPlay event.
 3. This node requires a PlayerController object as input. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
 4. Connect the output of LoginSilently to a StartInteractivity node from the Mixer category.
-5. Press Play in the Editor to test this out.
-6. Go to mixer.com/<your channel name> and you will see a "Give Health" button.
+5. Right click and search for the string "giveHealth". You will see the button you created in Interactive Studio.
+6. Right click and search for the string "Print Text". Add a Print Text node to the canvas. Change the In Text property to "Health++".
+7. Connect the Pressed output to the Print Text input.
+8. Save and close the Blueprint editor.
+9. Drag your Blueprint on to the scene.
+10. Save and press Play in the Editor to test this out.
+11. Press Shift + F1 to show the mouse cursor. Go to the browser and go to mixer.com/<your channel name> and you will see a "Give Health" button.
+12. When you click the button, the text "Health++" print to the screen. 
