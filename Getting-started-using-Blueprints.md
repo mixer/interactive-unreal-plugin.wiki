@@ -68,8 +68,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 ### Logging in to Mixer
 
 1. Create a new Blueprint. Select Actor as the type and name it "MixerBlueprint".
-2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category and connect the input to a suitable event trigger. For instance, the BeginPlay event.
-3. This node requires a PlayerController object as input. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
+2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category.
+3. Connect the event trigger from the BeginPlay event to the input for Login Silently.
+4. Right click on the canvas and add a Get Player Controller object. Connect the return value from the Get Player Controller object to the Player Controller property of the Login Silently object. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
 4. Connect the output of LoginSilently to a StartInteractivity node from the Mixer category.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-login-blueprint.PNG)
