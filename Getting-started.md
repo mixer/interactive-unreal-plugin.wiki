@@ -24,7 +24,7 @@ These instructions are written assuming you are [building the Unreal Engine from
 5. Add a new control. Make sure the control type is set to button (this is the default). Name the button "giveHealth". This is the string is referenced in your Unreal Blueprints or game code.
 6. Enter "Give Health" as the text property for the button.
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/getting-started-create-give-health-button.png)
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-givehealth.PNG)
 
 7. Drop the button on the grid.
 8. Click **Save**.
