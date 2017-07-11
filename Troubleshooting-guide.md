@@ -1,3 +1,6 @@
+**I can't connect to Mixer**
+Double check that you have linked your Mixer account to Unreal. You can check by going to **Edit** > **Project Settings**, then selecting **Mixer Interactivity** under the Plugins section. Double check that it says "Logged in as <Mixer username>" in the Game Binding header.
+
 **My game runs slowly**  
 Unreal throttles the Editor by default when the Window is not in focus. To turn this setting off you can:  
 1. Go to Edit > Editor Preferences....
