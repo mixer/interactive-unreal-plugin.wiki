@@ -76,9 +76,16 @@ These instructions are written assuming you are [building the Unreal Engine from
 PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
 ```
 
-5. Next, go to MyActor.cpp and add the following includes:
+5. Next, go to MyActor.h and add the following includes right above MyActor.generated.h:
 
 ```
 #include <MixerInteractivityModule.h>
 #include <MixerInteractivityTypes.h>
+#include "MyActor.generated.h"
 ```
+6. Get a reference to the MixerInteractityModule:
+
+```
+IMixerInteractivityModule::Get();
+```
+7. Close the unreal editor and build your project.
