@@ -67,21 +67,16 @@ These instructions are written assuming you are [building the Unreal Engine from
 
 ### Logging in to Mixer
 
-1. Create a new Blueprint. Select Actor as the type and name it "MixerBlueprint".
-2. In the EventGraph, right-click and place a LoginSilently node from the Mixer category and connect the input to a suitable event trigger. For instance, the BeginPlay event.
-3. This node requires a PlayerController object as input. This identifies the credentials that will be used to authenticate to Beam. This will be the player's Xbox Live token on platforms that support Xbox Live and the OAuth token for the Unreal Editor when using the Editor.
-4. Connect the output of LoginSilently to a StartInteractivity node from the Mixer category.
+1. Go to **File** > **New C++ Class...** to open the C++ class Wizard.
+2. Select **Actor** as the parent class. Click **Next**.
+3. Go to Visual Studio and under your game's project in the folder <project name>\Source\<project name>, you will see a file called "<Project Name>.Build.cs". Open that file.
+4. Add "MixerInteractivity"to the list of public dependency modules. This will help Unreal find the header files for the Mixer SDK.
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-login-blueprint.PNG)
+```PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });```
 
-5. Right click and search for the string "giveHealth". You will see the button you created in Interactive Studio.
-6. Right click and search for the string "Print Text". Add a Print Text node to the canvas. Change the In Text property to "Health++".
-7. Connect the Pressed output to the Print Text input.
+5. Next, go to MyActor.cpp and add the following includes:
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-give-health-blueprint.PNG)
-
-8. Save and close the Blueprint editor.
-9. Drag your Blueprint on to the scene.
-10. Save and press Play in the Editor to test this out.
-11. Press Shift + F1 to show the mouse cursor. Go to the browser and go to mixer.com/<your channel name> and you will see a "Give Health" button.
-12. When you click the button, the text "Health++" print to the screen. 
+```
+#include <MixerInteractivityModule.h>
+#include <MixerInteractivityTypes.h>
+```
