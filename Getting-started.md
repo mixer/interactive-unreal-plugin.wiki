@@ -32,24 +32,28 @@ These instructions are written assuming you are [building the Unreal Engine from
 ### Linking your interactive project to Unreal
 
 1. In the Unreal Editor, go to **Edit** > **Plugins** to open the Project Settings window.
-2. In the left pane, go to **Installed** > **Misc** and select **Mixer**. Check the **Enabled** checkbox, then click the **Restart now** button to restart the Unreal editor.
-3. Open a web browser and go to [Mixer's Interactive Studio](https://mixer.com/lab/oauth) to create an OAuth client.
-4. Click the **Create new client** button to create a new OAuth client.
+2. In the left pane, go to **Installed** > **Misc** and select **Mixer**. 
+3. Check the **Enabled** checkbox, then click the **Restart now** button to restart the Unreal editor.
+
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-enable-plugin.PNG)
+
+4. Open a web browser and go to [Mixer's Interactive Studio](https://mixer.com/lab/oauth) to create an OAuth client.
+5. Click the **Create new client** button to create a new OAuth client.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth.PNG)
 
-5. Fill out the form with these values:
+6. Fill out the form with these values:
 * Name: MyOAuthClient
 * Website: http://www.mixer.com
 * Hosts: *.mixer.com
-6. Press **Create** to create the client.
+7. Press **Create** to create the client.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
 
-7. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
-8. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
-9. Copy the **Client ID** of the OAuth client we just created and paste it in the **Client ID** field.
-10. Type **https://www.bing.com** in **Redirect Uri** field.
+8. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
+9. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
+10. Copy the **Client ID** of the OAuth client we just created and paste it in the **Client ID** field.
+11. Type **https://www.bing.com** in **Redirect Uri** field.
 
 ![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-link-to-unreal.PNG)
 
