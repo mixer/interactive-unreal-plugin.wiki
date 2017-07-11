@@ -73,7 +73,7 @@ These instructions are written assuming you are [building the Unreal Engine from
 4. Add "MixerInteractivity"to the list of public dependency modules. This will help Unreal find the header files for the Mixer SDK.
 
 ```
-PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
+    PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
 ```
 
 5. Next, go to MyActor.h and add the following includes right above MyActor.generated.h:
@@ -83,9 +83,16 @@ PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engi
 #include <MixerInteractivityTypes.h>
 #include "MyActor.generated.h"
 ```
-6. Get a reference to the MixerInteractityModule:
+6. In MyActor.cpp, add the following code to the AMyActor::BeginPlay method. Get a reference to the MixerInteractityModule and call LoginSilently to authenticate with Mixer:
 
 ```
-IMixerInteractivityModule::Get();
+    IMixerInteractivityModule::Get().LoginSilently();
 ```
-7. Close the unreal editor and build your project.
+
+7. Right below this line, call the StartInteractivity method. This will show the interactive controls on your Mixer channel page.
+
+```
+    IMixerInteractivityModule::Get().StartInteractivity();
+```
+
+8. Close the unreal editor and build your project.
