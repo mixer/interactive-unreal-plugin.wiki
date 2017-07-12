@@ -12,6 +12,15 @@ Returns singleton instance, loading the module on demand if needed
 
 ---
 
+#### IsAvailable   
+Checks to see if this module is loaded and ready.  It is only valid to call Get() if IsAvailable() returns true.
+
+#### Returns     
+###### bool    
+True if the module is loaded and ready to use.
+
+---
+
 #### LoginSilently    
 ##### Description     
 Sign a local user into the Mixer service without displaying UI. The operation will fail if user interaction. would be required to complete sign-in. The operation takes place asynchronously, with changes reported via the OnLoginStateChanged event.
@@ -181,13 +190,13 @@ Out parameter filled in with information about the button upon success.
 
 ##### Returns     
 ###### bool   
-True if button was found and OutState is valid.
+True if joystick was found and OutDesc is valid.
 
 ---  
 
 #### GetStickDescription    
 ##### Description     
-Retrieve information about a named button that is dependent on remote user and title interactions.  
+Retrieve information about a named joystick that is independent of its current state.  
 
 ##### Parameters   
 ###### Stick (FName)   
@@ -202,14 +211,111 @@ True if button was found and OutState is valid.
 
 ---  
 
-### Properties
-#### IsAvailable   
-Checks to see if this module is loaded and ready.  It is only valid to call Get() if IsAvailable() returns true.
+#### GetStickState    
+##### Description     
+Retrieve information about a named joystick that is dependent on remote user and title interactions. This includes x and y axis information.   
 
-#### Returns     
-###### bool    
-True if the module is loaded and ready to use.
+##### Parameters   
+###### Stick (FName)   
+Name of the joystick for which information should be returned.  
+
+###### OutState (FMixerStickState&)   
+Out parameter filled in with information about the joystick upon success.  
+
+##### Returns     
+###### bool   
+True if joystick was found and OutState is valid.
+
+---  
+
+#### GetCurrentUser    
+##### Description     
+Retrieve a structure describing the local user currently signed in to the Mixer service.   
+
+##### Returns     
+###### TSharedPtr\<const FMixerLocalUser\>   
+Returns the Mixer user. Invalid shared pointer when no user is signed in.
+
+---
+
+#### GetParticipant    
+##### Description     
+Retrieve a structure describing a remote user currently interacting with the title on the Mixer service.   
+
+##### Parameters   
+###### ParticipantId (uint32)   
+Mixer id of the remote user.  
+
+##### Returns     
+###### TSharedPtr\<const FMixerRemoteUser\>   
+Returns the Mixer user object with the given ID. Invalid shared pointer when no user could be found.
+
+---  
+
+#### CreateGroup    
+##### Description     
+Create a user group with the given name.  Groups may be used to show different scenes to different segments of the participating audience. No-op if the group already exists.    
+
+##### Parameters   
+###### GroupName (FName)   
+Name for the new group.  
+
+###### InitialScene (FName)   
+Interactive scene that this new group should see.  
+
+##### Returns     
+###### bool   
+True if group is newly created.  False if it already existed (interactive scene will not be changed).
+
+--- 
+
+#### GetParticipantsInGroup    
+##### Description     
+Retrieve the collection of participants that belong to the named group.    
+
+##### Parameters   
+###### GroupName (FName)   
+Name of the group for which to retrieve participants.  
+
+###### OutParticipants (TArray\<TSharedPtr\<const FMixerRemoteUser\>\>&)   
+Out parameter filled with the members of the named group.  
+
+##### Returns     
+###### bool   
+True if the group exists (even if it is empty).  False otherwise.
+
+---   
+
+#### MoveParticipantToGroup    
+##### Description     
+Move a single participant to the named group.    
+
+##### Parameters   
+###### GroupName (FName)   
+Name of the group for which to retrieve participants.  
+
+###### ParticipantId (uint32)   
+Name of the group for which to retrieve participants.  
+
+##### Returns
+###### bool   
+True if the destination group exists. False otherwise.  
+
+---   
+
+#### CaptureSparkTransaction    
+##### Description     
+Captures a given interactive event transaction, charging the sparks to the appropriate remote participant.    
+
+##### Parameters   
+###### TransactionId (FName)   
+Id of the transaction for which sparks should be charged (obtained from event).  
+
+##### Returns
+###### void   
+
+--- 
 
 ### Events
 
-### Remarks
+####
