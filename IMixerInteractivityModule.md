@@ -322,17 +322,25 @@ Id of the transaction for which sparks should be charged (obtained from event).
 ##### Description     
 Occurs when the state of the logged in user has changed. 
 
+---
+
 #### OnInteractivityStateChanged    
 ##### Description     
 Occurs when the interactivity state of the Mixer service has changed. For instance, the state would change to EMixerInteractivityState::Interactive if there was a call to StartInteractivity and the channel's interactive controls are enabled.
+
+---
 
 #### OnParticipantStateChanged   
 ##### Description     
 Occurs when the state of a participant has changed. For instance, if a participant has joined or left a session. 
 
+---
+
 #### OnButtonEvent   
 ##### Description     
 Occurs when a viewer has pressed a button on the website. 
+
+---
 
 #### OnStickEvent   
 ##### Description     
