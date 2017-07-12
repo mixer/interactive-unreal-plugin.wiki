@@ -10,6 +10,19 @@ A tutorial to teach you the basics of getting your game integrated with Beam.
 A useful guide for common errors and how to fix them.   
 [Troubleshooting guide](https://github.com/mixer/interactive-unreal-plugin/wiki/Troubleshooting-guide)
 
-**Known Issues**   
-A list of known issues with the latest version of the Mixer SDK.   
-[Known issues]()
+**Known issues**   
+A list of known issues with the SDK and Interactive Studio.   
+[Troubleshooting guide](https://github.com/mixer/interactive-unreal-plugin/wiki/Known-Issues)
+
+**API Reference**   
+* [IMixerInteractivityModule](https://github.com/mixer/interactive-unreal-plugin/wiki/IMixerInteractivityModule) - The primary class you will be interacting with. It has methods for connecting to the service and receiving input from the audience.
+* [EMixerInteractivityState](https://github.com/mixer/interactive-unreal-plugin/wiki/EMixerInteractivityState) - An enumeration for the logged in state of the player.
+* [EMixerLoginState](https://github.com/mixer/interactive-unreal-plugin/wiki/EMixerLoginState) - An enumeration for the logged in state of the player.
+* [FMixerButtonDescription](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerButtonDescription) - Represents the Studio-configured properties of a button that are immutable during an interactive session.
+* [FMixerButtonEventDetails](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerButtonEventDetails) - Additional information about a button event.
+* [FMixerButtonState](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerButtonState) - Represents the properties of a button that may change during an interactive session in response to remote user and/or title interaction.
+* [FMixerLocalUser](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerLocalUser) - Represents a user on the local device who is logged in to Mixer and potentially operating an interactive session.
+* [FMixerRemoteUser](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerRemoteUser) - Represents a remote user participating in a Mixer interactive session.
+* [FMixerStickDescription](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerStickDescription) - Represents the Studio-configured properties of a joystick that are immutable during an interactive session.
+* [FMixerStickState](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerStickState) - Represents the properties of a joystick that may change during an interactive session in response to remote user and/or title interaction.
+* [FMixerUser](https://github.com/mixer/interactive-unreal-plugin/wiki/FMixerUser) - Base type for all Mixer users.
