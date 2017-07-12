@@ -1,3 +1,5 @@
+Base type for all Mixer users.   
+
 ### Properties   
 
 #### Name (FString)  
