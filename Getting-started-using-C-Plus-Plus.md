@@ -71,28 +71,36 @@ These instructions are written assuming you are [building the Unreal Engine from
 2. Select **Actor** as the parent class. Click **Next**.
 3. Go to Visual Studio and under your game's project in the folder <project name>\Source\<project name>, you will see a file called "<Project Name>.Build.cs". Open that file.
 4. Add "MixerInteractivity"to the list of public dependency modules. This will help Unreal find the header files for the Mixer SDK.
-
 ```
     PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
 ```
 
 5. Next, go to MyActor.h and add the following includes right above MyActor.generated.h:
-
 ```
 #include <MixerInteractivityModule.h>
 #include <MixerInteractivityTypes.h>
 #include "MyActor.generated.h"
 ```
-6. In MyActor.cpp, add the following code to the AMyActor::BeginPlay method. This will authenticate with the Mixer service:
-
+6. Next, we will add the code to log in. First go to MyActor.h, and add a function declaration for a login state changed handler:
 ```
+    void OnLoginStateChanged(EMixerLoginState state);
+```
+7. In MyActor.cpp, add a the following function. This function will wait until login has completed and then call the StartInteractivity method to show the interactive controls on the Mixer channel:
+```
+void AMyPawn::OnLoginStateChanged(EMixerLoginState newState)
+{
+    if (newState == EMixerLoginState::Logged_In)
+    {
+        IMixerInteractivityModule::Get().StartInteractivity();
+    }
+}
+```
+8. In MyActor.cpp, add the following code to the AMyActor::BeginPlay method. This will authenticate with the Mixer service. From the previous step, when login completes, the OnLoginStateChanged handler will get called and start interactivity.
+```
+    FDelegateHandle LoginStateDelegateHandle = IMixerInteractivityModule::Get().OnLoginStateChanged().AddUObject(this, &AMyPawn::OnLoginStateChanged);
     IMixerInteractivityModule::Get().LoginSilently();
 ```
-
-7. Right below this line, call the StartInteractivity method. This will show the interactive controls on your Mixer channel page.
-
-```
-    IMixerInteractivityModule::Get().StartInteractivity();
-```
-
-8. Close the unreal editor and build your project.
+9. Close the unreal editor and build your project.
+10. When the editor launches, drag your pawn into the scene and press Play.
+11. Press Shift+F1 to see the mouse.
+12. Open a browser and navigate to your channel page (https://www.mixer.com/<your channel name>) and you will see your "Give Health" button control.
