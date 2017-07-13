@@ -1,4 +1,4 @@
-These instructions are written assuming you are [building the Unreal Engine from source](https://www.unrealengine.com/ue4-on-github). If you aren't, don't worry, the steps are almost the same so you can still use these instructions.
+These instructions are written assuming you are [building the Unreal Engine from source](https://www.unrealengine.com/ue4-on-github). If you aren't, don't worry, start with the steps at [[Working with a pre-built version of Unreal Engine]] and then pick up these instructions at [[Create an interactive project|getting-started-using-c-plus-plus#create-an-interactive-project]].
 
 ### Build the plugin
 
