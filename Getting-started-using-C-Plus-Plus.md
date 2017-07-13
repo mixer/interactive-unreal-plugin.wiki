@@ -63,11 +63,11 @@ specified in `interactive-unreal-plugin`'s `.gitmodules` file.
 
 6. Fill out the form with these values:
 * Name: MyOAuthClient
-* Website: http://www.mixer.com
-* Hosts: *.mixer.com
+* Website: httsp://www.bing.com
+* Hosts: *.bing.com
 7. Press **Create** to create the client.
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-oauth-values.PNG)
 
 8. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
 9. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
