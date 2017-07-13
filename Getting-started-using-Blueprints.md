@@ -1,13 +1,34 @@
 These instructions are written assuming you are [building the Unreal Engine from source](https://www.unrealengine.com/ue4-on-github). If you aren't, don't worry, the steps are almost the same so you can still use these instructions.
 
+### Enlist in this repo
+
+**Note:** This repository contains a [git submodule](https://git-scm.com/docs/git-submodule)
+called `interactive-cpp`. This library is the core C++ SDK for Mixer Interactivity, which the Unreal plugin builds upon.
+
+To clone the `interactive-unreal-plugin` repository and initialize the `interactive-cpp`
+submodule, run the following command:
+
+```
+$ git clone --recursive https://github.com/mixer/interactive-unreal-plugin.git interactive-unreal-plugin
+```
+
+Alternatively, the submodule may be initialized independently from the clone
+by running the following command:
+
+```
+$ git submodule update --init --recursive
+```
+
+The submodule points to the tip of the branch of the `interactive-cpp` repository
+specified in `interactive-unreal-plugin`'s `.gitmodules` file. 
+
 ### Build the plugin
 
-1. Enlist in this repo.
-2. Go to your Unreal enlistment and navigate to \Engine\Plugins\Runtime\.
-3. Create a folder called **Mixer**.
-4. Go to your enlistment from step 1. Copy everything and paste it in the **Mixer** folder you created in the previous step.
-5. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
-6. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
+1. Go to your Unreal enlistment and navigate to \Engine\Plugins\Runtime\.
+2. Create a folder called **Mixer**.
+3. Go to your enlistment from step 1. Copy everything and paste it in the **Mixer** folder you created in the previous step.
+4. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
+5. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
 
 ### Create an interactive project
 
