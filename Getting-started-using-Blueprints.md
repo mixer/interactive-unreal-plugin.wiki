@@ -1,30 +1,9 @@
 These instructions are written assuming you are [building the Unreal Engine from source](https://www.unrealengine.com/ue4-on-github). If you aren't, don't worry, the steps are almost the same so you can still use these instructions.
 
-### Enlist in this repo
-
-**Note:** This repository contains a [git submodule](https://git-scm.com/docs/git-submodule)
-called `interactive-cpp`. This library is the core C++ SDK for Mixer Interactivity, which the Unreal plugin builds upon.
-
-To clone the `interactive-unreal-plugin` repository and initialize the `interactive-cpp`
-submodule, run the following command:
-
-```
-$ git clone --recursive https://github.com/mixer/interactive-unreal-plugin.git interactive-unreal-plugin
-```
-
-Alternatively, the submodule may be initialized independently from the clone
-by running the following command:
-
-```
-$ git submodule update --init --recursive
-```
-
-The submodule points to the tip of the branch of the `interactive-cpp` repository
-specified in `interactive-unreal-plugin`'s `.gitmodules` file. 
-
 ### Build the plugin
 
-1. Go to your enlistment for this repro and copy the root folder (interactive-unreal-plugin) into \Engine\Plugins\Runtime\.
+1. Enlist in this repo.
+1. Go to your enlistment copy the root folder (interactive-unreal-plugin) into \Engine\Plugins\Runtime\.
 2. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
 3. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
 
@@ -63,11 +42,11 @@ specified in `interactive-unreal-plugin`'s `.gitmodules` file.
 
 6. Fill out the form with these values:
 * Name: MyOAuthClient
-* Website: httsp://www.bing.com
-* Hosts: *.bing.com
+* Website: http://www.mixer.com
+* Hosts: *.mixer.com
 7. Press **Create** to create the client.
 
-![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-oauth-values.PNG)
+![](https://github.com/mixer/interactive-unity-plugin/raw/master/documentation/media/images/unreal-studio-new-oauth-2.PNG)
 
 8. Go back to the Unreal editor and go to **Edit** > **Project Settings...** to open the Project Settings window.
 9. In the left pane, scroll down to the Plugins section and select **Mixer Interactivity**.
