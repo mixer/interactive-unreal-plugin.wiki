@@ -10,4 +10,4 @@ If you're not building UE4 from scratch but you'd like to build your own version
 
 4. Copy the contents of the output directory in step 3 to Engine\Plugins\Runtime\Mixer in your UE4 install directory.
 
-Alternatively, for supported UE4 versions you can use pre-built plugin binaries from the [Releases page](https://github.com/mixer/interactive-unreal-plugin/releases).
+Alternatively, for supported UE4 versions you can use pre-built plugin binaries from the [Releases page](https://github.com/mixer/interactive-unreal-plugin/releases).  After downloading a release, unzip it and copy the contents to Engine\Plugins\Runtime\Mixer in your UE4 install directory.
