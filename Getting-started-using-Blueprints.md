@@ -3,9 +3,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 ### Build the plugin
 
 1. Enlist in this repo.
-1. Go to your enlistment copy the root folder (interactive-unreal-plugin) into \Engine\Plugins\Runtime\.
-2. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
-3. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
+2. Go to your enlistment copy the root folder (interactive-unreal-plugin) into \Engine\Plugins\Runtime\.
+3. Go to the root of your Unreal enlistment and run the script: GenerateProjectFiles.bat. This will add the Mixer plugin to the Unreal solution.
+4. Open the UE4.sln and press F5 to build the Mixer plugin and run the Unreal Editor.
 
 ### Create an interactive project
 
