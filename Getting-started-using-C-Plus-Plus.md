@@ -101,3 +101,5 @@ void AMyPawn::OnLoginStateChanged(EMixerLoginState newState)
 10. When the editor launches, drag your pawn into the scene and press Play.
 11. Press Shift+F1 to see the mouse.
 12. Open a browser and navigate to your channel page (https://www.mixer.com/<your channel name>) and you will see your "Give Health" button control.
+
+Note: these instructions rely on running the Unreal Editor using Mixer credentials [[established earlier|getting-started-using-c-plus-plus#Linking-your-interactive-project-to-Unreal]].  For help on getting started with Mixer login at runtime see [[this page|Establishing-Mixer-credentials-outside-the-Unreal-Editor]].
