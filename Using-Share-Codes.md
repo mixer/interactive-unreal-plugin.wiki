@@ -14,7 +14,7 @@ The second, "Anyone with the versionId and code can play", option generates a sh
 ## Using the Share Code        
 You’ll need to set the share code using code (as opposed to the other values which can be set from the Unreal editor UI).
  
-The share code is an optional 3rd parameter to the initialize function. The initialize function is part of the underlying C++ SDK which the UE4 SDK calls.
+The share code is an optional 3rd parameter to the initialize function on the InteractivityManager class. The initialize function is part of the underlying C++ SDK which the UE4 SDK calls.
  
       _MIXERIMP bool initialize(
             _In_ string_t interactiveVersion,
