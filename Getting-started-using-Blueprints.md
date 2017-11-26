@@ -83,3 +83,16 @@ These instructions are written assuming you are [building the Unreal Engine from
 10. Save and press Play in the Editor to test this out.
 11. Press Shift + F1 to show the mouse cursor. Go to the browser and go to mixer.com/<your channel name> and you will see a "Give Health" button.
 12. When you click the button, the text "Health++" print to the screen. 
+
+## Additional common next steps
+If you are shipping an Xbox One game, we encourage you to take the following steps.
+
+### Share Codes
+If you want to share a build of your game with others. For example, you want to give a demo of your Mixer integration to a publisher, we recommend using share codes. Learn how to use share codes [here](https://github.com/mixer/interactive-unreal-plugin/wiki/Using-Share-Codes)    
+
+### Test streams
+If you are shipping your game on Xbox One and want to test your Mixer integration without others seeing your game, you can use the test streams feature. To get access to Test Streams, send an email with to mixerdevinfo@microsoft.com with the following information:
+* Your Xbox Live sandbox
+* The mixer channel names of the accounts you will be broadcasting from
+
+Once you have access, you can read more about the feature [here](https://watchbeam.zendesk.com/hc/en-us/articles/115005120666).
