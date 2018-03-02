@@ -3,7 +3,7 @@ Mixer is Microsoft's low-latency game video streaming platform focused on blurri
 Imagine allowing your audience to easily control a secondary character within your game or help the player with a well timed power up. Or, perhaps pit members of the audience against each other to help or hinder the player. The best part, is this plugin supports Blueprints allowing you to add Mixer interactivity your game without even writing code!
 
 **Getting started**   
-A tutorial to teach you the basics of getting your game integrated with Beam.   
+A tutorial to teach you the basics of getting your game integrated with Mixer.   
 [Getting started (Blueprints)](https://github.com/mixer/interactive-unreal-plugin/wiki/Getting-started-using-Blueprints)    
 [Getting started (C++)](https://github.com/mixer/interactive-unreal-plugin/wiki/Getting-started-using-C-Plus-Plus)
 
