@@ -67,9 +67,9 @@ These instructions are written assuming you are [building the Unreal Engine from
 1. Go to **File** > **New C++ Class...** to open the C++ class Wizard.
 2. Select **Actor** as the parent class. Click **Next**.
 3. Go to Visual Studio and under your game's project in the folder <project name>\Source\<project name>, you will see a file called "<Project Name>.Build.cs". Open that file.
-4. Add "MixerInteractivity"to the list of public dependency modules. This will help Unreal find the header files for the Mixer SDK.
+4. Add "MixerInteractivity"to the list of public include path modules. This will help Unreal find the header files for the Mixer SDK.
 ```
-    PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "MixerInteractivity" });
+    PublicIncludePathModuleNames.Add("MixerInteractivity");
 ```
 
 5. Next, go to MyActor.h and add the following includes right above MyActor.generated.h:
