@@ -81,7 +81,7 @@ These instructions are written assuming you are [building the Unreal Engine from
 8. Save and close the Blueprint editor.
 9. Drag your Blueprint on to the scene.
 10. Save and press Play in the Editor to test this out.
-11. Press Shift + F1 to show the mouse cursor. Go to the browser and go to mixer.com/<your channel name> and you will see a "Give Health" button.
+11. Press Shift + F1 to show the mouse cursor. Go to the browser and go to mixer.com/[your channel name] and you will see a "Give Health" button.
 12. When you click the button, the text "Health++" print to the screen. 
 
 ## Additional common next steps
