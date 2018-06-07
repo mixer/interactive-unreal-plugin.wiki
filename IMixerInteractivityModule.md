@@ -37,7 +37,7 @@ True if a login attempt was started; results will be reported via OnLoginStateCh
 
 #### LoginWithUI    
 ##### Description     
-Sign a local user into the Mixer service without displaying UI. The operation will fail if user interaction. would be required to complete sign-in. The operation takes place asynchronously, with changes reported via the OnLoginStateChanged event.
+Sign a local user into the Mixer service displaying OAuth login UI if necessary.  UI will be hosted in a default-styled popup window.  The operation takes place asynchronously, with changes reported via the OnLoginStateChanged event. Not supported on all platforms.
 
 ##### Parameters   
 ###### UserId (TSharedPtr\<const FUniqueNetId\>)   
