@@ -64,8 +64,8 @@ These instructions are written assuming you are [building the Unreal Engine from
 
 ### Logging in to Mixer
 
-1. Go to **File** > **New C++ Class...** to open the C++ class Wizard.
-2. Select **Actor** as the parent class. Click **Next**.
+1. Go to **File** > **New C++ Class...** to open the C++ class Wizard. Name it "MyModule". 
+2. Select **Actor** as the parent class. Name it "MyActor". Click **Next**.
 3. Go to Visual Studio and under your game's project in the folder <project name>\Source\<project name>, you will see a file called "<Project Name>.Build.cs". Open that file.
 4. Add "MixerInteractivity"to the list of public include path modules. This will help Unreal find the header files for the Mixer SDK.
 ```
@@ -97,7 +97,7 @@ void AMyPawn::OnLoginStateChanged(EMixerLoginState newState)
     FDelegateHandle LoginStateDelegateHandle = IMixerInteractivityModule::Get().OnLoginStateChanged().AddUObject(this, &AMyPawn::OnLoginStateChanged);
     IMixerInteractivityModule::Get().LoginSilently();
 ```
-9. Close the unreal editor and build your project.
+9. Close the unreal editor and build your project. Note: This step is not necessary if you are not building Unreal from source.
 10. When the editor launches, drag your pawn into the scene and press Play.
 11. Press Shift+F1 to see the mouse.
 12. Open a browser and navigate to your channel page (https://www.mixer.com/<your channel name>) and you will see your "Give Health" button control.
