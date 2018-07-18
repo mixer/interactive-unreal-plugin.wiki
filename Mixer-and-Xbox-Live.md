@@ -19,5 +19,12 @@ Note that you don't need to broadcast to test interactive. Interactive controls 
 
 If you're broadcasting from your DevKit you'll be automatically placed in Test Stream mode. You want to make sure that your game has a Title ID and Service Configuration ID. If it doesn't, broadcasting won't work.
 
+**Video is not showing the right frames**
+If you are broadcasting from Xbox and you see test frames (the astronauts in the living room) this is because your game is not released yet and Xbox Live is blocking the broadcast. If you want to see the frames, you can go to the developer portal and change the embargo settings to allow broadcasting.   
+
+An alternative is to use a capture card instead of the guide to broadcast.  
+
+The most popular workflow though is to work with the test frames. Since the interactive controls show up and the Xbox is usually close enough to see, the video isn't necessary for testing and development.    
+
 ### Certification    
 There are no certification requirements for Mixer. Mixer functionality will not be tested during certification.
